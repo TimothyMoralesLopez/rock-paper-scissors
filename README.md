@@ -1,3 +1,3 @@
 This is my Rock Paper Scissors project. I am excited to be able to use what I have learned in JavaScript so far to implement this game. I will utilize psuedocode to first create an outline for what I plan to write, then break the whole project into tiny more manageable pieces that I can eventually put together to finish the project.
 
-This is my Rock Paper Scissors project - completed! 
+This is my Rock Paper Scissors project - completed! The project was not as time-consuming as I had anticipated it being. I was able to make a plan using psuedocode of what I needed to do, then implement it in the JavaScript file. I know the code is not optimized nor is it the most efficient it could be, so I am excited to come back after I've learned more to really spruce it up and hopefully add a GUI to it. 
